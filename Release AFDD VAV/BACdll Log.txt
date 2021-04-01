@@ -1,0 +1,29 @@
+* * *
+BACdll Diagnostics File
+Process Attach 11:37:00 06/April/2017
+Find Adapter 0: 'Broadcom NetXtreme Gigabit Ethernet Driver' name:'\Device\NPF_{B34D70A9-5F21-41C1-AF0E-A8BCCB8A5A69}'
+- Address type 23  data 0 0 0 0 
+- Address type 2  data 129 6 162 135 
+Find Adapter 1: 'VMware Virtual Ethernet Adapter' name:'\Device\NPF_{F77E3C4D-501E-42D3-9FC6-2AF2E1DDB8D5}'
+- Address type 23  data 0 0 0 0 
+- Address type 2  data 192 168 133 1 
+Find Adapter 2: 'VMware Virtual Ethernet Adapter' name:'\Device\NPF_{65248AF0-65BE-465F-A132-FE6993F511BE}'
+- Address type 23  data 0 0 0 0 
+- Address type 2  data 192 168 64 1 
+Found 3 adapters total
+Set adapter 0 as default.
+About to open adapters..
+Opening adapter 0 'Broadcom NetXtreme Gigabit Ethernet Driver'...
+PCAP version WinPcap version 4.1.2 (packet.dll version 4.1.0.2001), based on libpcap version 1.0 branch 1_0_rel0b (20091008)
+Success opening adapter
+Opening adapter 1 'VMware Virtual Ethernet Adapter'...
+PCAP version WinPcap version 4.1.2 (packet.dll version 4.1.0.2001), based on libpcap version 1.0 branch 1_0_rel0b (20091008)
+Success opening adapter
+Opening adapter 2 'VMware Virtual Ethernet Adapter'...
+PCAP version WinPcap version 4.1.2 (packet.dll version 4.1.0.2001), based on libpcap version 1.0 branch 1_0_rel0b (20091008)
+Success opening adapter
+About to call PacketOpenAdapter to get MAC addresses..
+- MAC 0 address: D4 AE 52 B9 72 B4 
+- MAC 1 address: 00 50 56 C0 00 01 
+- MAC 2 address: 00 50 56 C0 00 08 
+End of diagnostics for current session.

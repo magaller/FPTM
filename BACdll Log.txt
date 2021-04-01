@@ -1,0 +1,16 @@
+* * *
+BACdll Diagnostics File
+Process Attach 17:14:18 18/May/2020
+Find Adapter 0: 'Intel(R) Ethernet Connection (7) I219-LM' name:'\Device\NPF_{4C947467-D04C-4D37-AD4E-2BF2DEDD4E3C}'
+- Address type 23  data 0 0 0 0 
+- Address type 23  data 0 0 0 0 
+- Address type 2  data 129 6 39 79 
+Found 1 adapters total
+Set adapter 0 as default.
+About to open adapters..
+Opening adapter 0 'Intel(R) Ethernet Connection (7) I219-LM'...
+PCAP version WinPcap version 4.1.3 (packet.dll version 4.1.0.2980), based on libpcap version 1.0 branch 1_0_rel0b (20091008)
+Success opening adapter
+About to call PacketOpenAdapter to get MAC addresses..
+- MAC 0 address: E4 54 E8 B4 AC BB 
+End of diagnostics for current session.

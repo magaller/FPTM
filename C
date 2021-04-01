@@ -1,0 +1,5 @@
+<BTM>
+  <devices>
+    <device id="0" mac="12" ip="0.0.0.0" ipport="47808" net="10" routermac="D4BED94E25E7" routerip="0.0.0.0" routeripport="47808" configID="2" />
+  </devices>
+</BTM>

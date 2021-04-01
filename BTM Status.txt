@@ -1,0 +1,2549 @@
+Start OnInitDialog
+Start BTMline
+BTMline start device
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+Start BTMline
+BTMline start device
+BTMline start device loop:
+BTMline start object
+BTMline start instance
+BTMline exit
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 1
+Starting for loop for 1 iterations
+   Loop iter 0/1 step 1
+   Loop iter 0/1 step 2- MAC D4BED94E25E7 IP 0.0.0.0 Port 0 Net 0 RouterMAC  RouterIP 0.0.0.0 RouterPort 0
+   Loop iter 0/1 step 3
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Starting for loop for 1 iterations
+   Loop iter 0/1 step 1
+   Loop iter 0/1 step 2- MAC D4BED94E25E7 IP 0.0.0.0 Port 0 Net 0 RouterMAC  RouterIP 0.0.0.0 RouterPort 0
+   Loop iter 0/1 step 3
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Starting for loop for 1 iterations
+   Loop iter 0/1 step 1
+   Loop iter 0/1 step 2- MAC D4BED94E25E7 IP 0.0.0.0 Port 0 Net 0 RouterMAC  RouterIP 0.0.0.0 RouterPort 0
+   Loop iter 0/1 step 3
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Starting for loop for 0 iterations
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 1
+Starting for loop for 1 iterations
+   Loop iter 0/1 step 1
+   Loop iter 0/1 step 2- MAC D4BED94E25E7 IP 0.0.0.0 Port 0 Net 0 RouterMAC  RouterIP 0.0.0.0 RouterPort 0
+   Loop iter 0/1 step 3
+After loop 1, exiting AddBACnetDevices
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : 'D4BED94E25E7'
+   OnInitDialog loop RTR : ''
+   OnInitDialog loop Address 4
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : '10'
+   OnInitDialog loop RTR : 'D4BED94E25E7'
+   OnInitDialog loop Address 3
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start AddBACnetDevices
+getDevListCount is 1
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : '10'
+   OnInitDialog loop RTR : 'D4BED94E25E7'
+   OnInitDialog loop Address 3
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : '10'
+   OnInitDialog loop RTR : 'D4BED94E25E7'
+   OnInitDialog loop Address 3
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : '10'
+   OnInitDialog loop RTR : 'D4BED94E25E7'
+   OnInitDialog loop Address 3
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : '10'
+   OnInitDialog loop RTR : 'D4BED94E25E7'
+   OnInitDialog loop Address 3
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : '10'
+   OnInitDialog loop RTR : 'D4BED94E25E7'
+   OnInitDialog loop Address 3
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : '10'
+   OnInitDialog loop RTR : 'D4BED94E25E7'
+   OnInitDialog loop Address 3
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : '10'
+   OnInitDialog loop RTR : 'D4BED94E25E7'
+   OnInitDialog loop Address 3
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : '10'
+   OnInitDialog loop RTR : 'D4BED94E25E7'
+   OnInitDialog loop Address 3
+   OnInitDialog loop step 3
+   Printing Address: 0
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : '10'
+   OnInitDialog loop RTR : 'D4BED94E25E7'
+   OnInitDialog loop Address 3
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+   OnInitDialog loop step 1
+   OnInitDialog loop step 2
+   OnInitDialog loop MAC : '10'
+   OnInitDialog loop RTR : 'D4BED94E25E7'
+   OnInitDialog loop Address 3
+   OnInitDialog loop step 3
+   Printing Address: 0
+Exit OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 1
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2
+Start AddBACnetDevices
+getDevListCount is 0
+Start OnInitDialog
+OnInitDialog step 1
+OnInitDialog step 2

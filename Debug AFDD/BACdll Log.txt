@@ -1,0 +1,22 @@
+* * *
+BACdll Diagnostics File
+Process Attach 16:09:48 17/June/2016
+Find Adapter 0: 'Microsoft' name:'\Device\NPF_{D8E81A6A-7642-4EB3-8BF5-A983C58B9C80}'
+- Address type 23  data 0 0 0 0 
+- Address type 2  data 0 0 0 0 
+Find Adapter 1: 'Broadcom NetXtreme Gigabit Ethernet Driver' name:'\Device\NPF_{B34D70A9-5F21-41C1-AF0E-A8BCCB8A5A69}'
+- Address type 23  data 0 0 0 0 
+- Address type 2  data 129 6 162 135 
+Found 2 adapters total
+Set adapter 0 as default.
+About to open adapters..
+Opening adapter 0 'Microsoft'...
+PCAP version WinPcap version 4.1.2 (packet.dll version 4.1.0.2001), based on libpcap version 1.0 branch 1_0_rel0b (20091008)
+Success opening adapter
+Opening adapter 1 'Broadcom NetXtreme Gigabit Ethernet Driver'...
+PCAP version WinPcap version 4.1.2 (packet.dll version 4.1.0.2001), based on libpcap version 1.0 branch 1_0_rel0b (20091008)
+Success opening adapter
+About to call PacketOpenAdapter to get MAC addresses..
+- MAC 0 address: 00 02 72 A2 DA 7E 
+- MAC 1 address: D4 AE 52 B9 72 B4 
+End of diagnostics for current session.

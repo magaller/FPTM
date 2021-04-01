@@ -1,0 +1,8 @@
+local MAC = D4AE52B972B4
+SendBACnetUDPIP returned 1
+local MAC = D4AE52B972B4
+SendBACnetUDPIP returned 1
+local MAC = D4AE52B972B4
+SendBACnetUDPIP returned 1
+local MAC = D4AE52B972B4
+SendBACnetUDPIP returned 1

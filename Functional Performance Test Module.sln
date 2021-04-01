@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Functional Performance Test Module", "Functional Performance Test Module.vcxproj", "{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug AFDD Iowa|Win32 = Debug AFDD Iowa|Win32
+		Debug AFDD Sparks|Win32 = Debug AFDD Sparks|Win32
+		Debug VAV|Win32 = Debug VAV|Win32
+		Debug|Win32 = Debug|Win32
+		Release AFDD Sparks|Win32 = Release AFDD Sparks|Win32
+		Release AFDD VAV|Win32 = Release AFDD VAV|Win32
+		Release VAV|Win32 = Release VAV|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Debug AFDD Iowa|Win32.ActiveCfg = Debug AFDD VAV|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Debug AFDD Iowa|Win32.Build.0 = Debug AFDD VAV|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Debug AFDD Sparks|Win32.ActiveCfg = Debug AFDD VAV|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Debug AFDD Sparks|Win32.Build.0 = Debug AFDD VAV|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Debug VAV|Win32.ActiveCfg = Debug AFDD VAV|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Debug VAV|Win32.Build.0 = Debug AFDD VAV|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Debug|Win32.ActiveCfg = Debug|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Debug|Win32.Build.0 = Debug|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Release AFDD Sparks|Win32.ActiveCfg = Release AFDD CAIR|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Release AFDD Sparks|Win32.Build.0 = Release AFDD CAIR|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Release AFDD VAV|Win32.ActiveCfg = Release AFDD VAV|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Release AFDD VAV|Win32.Build.0 = Release AFDD VAV|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Release AFDD VAV|Win32.Deploy.0 = Release AFDD VAV|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Release VAV|Win32.ActiveCfg = Release AFDD CAIR|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Release VAV|Win32.Build.0 = Release AFDD CAIR|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Release|Win32.ActiveCfg = Release|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Release|Win32.Build.0 = Release|Win32
+		{F76C3FF6-540A-45C9-B019-3387BDC4DCF4}.Release|Win32.Deploy.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
